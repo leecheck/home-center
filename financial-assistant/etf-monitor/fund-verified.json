@@ -1,0 +1,61 @@
+{
+  "quarter": [
+    {
+      "SECURITY_CODE": "601985",
+      "END_DATE": "2026-09-30 00:00:00",
+      "HOLD_NUM": 992528299,
+      "HOLDER_NAME": "国新产业资本管理有限公司"
+    },
+    {
+      "SECURITY_CODE": "600050",
+      "END_DATE": "2026-09-30 00:00:00",
+      "HOLD_NUM": 1250576991,
+      "HOLDER_NAME": "国新产业资本管理有限公司"
+    },
+    {
+      "SECURITY_CODE": "002039",
+      "END_DATE": "2026-09-30 00:00:00",
+      "HOLD_NUM": 8201445,
+      "HOLDER_NAME": "国新产业资本管理有限公司"
+    },
+    {
+      "SECURITY_CODE": "601985",
+      "END_DATE": "2026-06-30 00:00:00",
+      "HOLD_NUM": 968706699,
+      "HOLDER_NAME": "国新产业资本管理有限公司"
+    },
+    {
+      "SECURITY_CODE": "600050",
+      "END_DATE": "2026-06-30 00:00:00",
+      "HOLD_NUM": 1250576991,
+      "HOLDER_NAME": "国新产业资本管理有限公司"
+    },
+    {
+      "SECURITY_CODE": "601985",
+      "END_DATE": "2026-03-31 00:00:00",
+      "HOLD_NUM": 761593311,
+      "HOLDER_NAME": "国新产业资本管理有限公司"
+    },
+    {
+      "SECURITY_CODE": "600050",
+      "END_DATE": "2026-03-31 00:00:00",
+      "HOLD_NUM": 1094531191,
+      "HOLDER_NAME": "国新产业资本管理有限公司"
+    }
+  ],
+  "progress": {
+    "code": "002039",
+    "name": "黔源电力",
+    "group": "国新",
+    "holder": "国新产业资本管理有限公司",
+    "notice": "2026-12-29",
+    "start": "2026-11-13",
+    "end": "2026-12-28",
+    "kind": "计划进展",
+    "status": "进展公告",
+    "current": 34204941,
+    "delta": 8139280,
+    "title": "计划累计增持（已含分段）",
+    "url": "https://data.eastmoney.com/notices/detail/002039/AN202612281833225698.html"
+  }
+}

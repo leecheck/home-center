@@ -1,0 +1,11 @@
+node_modules/
+etf-monitor/data/
+*.sqlite*
+*.db*
+*.log
+.env*
+*.key
+*.pem
+*.bak
+backups/
+fund-seed.json.gz

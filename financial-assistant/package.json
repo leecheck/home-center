@@ -1,0 +1,19 @@
+{
+  "name": "xirang-financial-assistant",
+  "version": "1.0.0",
+  "dependencies": {
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node etf-monitor/server.mjs",
+    "assistant": "node etf-monitor/server.mjs",
+    "test": "node --test etf-monitor/tests/*.test.mjs",
+    "etf:monitor": "node etf-monitor/server.mjs",
+    "etf:test": "node --test etf-monitor/tests/*.test.mjs"
+  }
+}
